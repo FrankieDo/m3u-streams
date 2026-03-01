@@ -45,7 +45,8 @@ https://hls.iill.top/api/dsyp/index.m3u8
 #EXTINF:-1 tvg-id="LS Time電影台" tvg-name="LS Time電影台" tvg-logo="https://epg.iill.top/logo/龍祥時代.png" group-title="•綜合「測試」",龍祥時代
 https://hls.iill.top/api/lxsd/index.m3u8
 
-#EXTINF:-1 tvg-id="CCTV1综合" tvg-name="CCTV1综合" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/2201/057/821/202204010054_1626677502161_H169_1080.jpg" group-title="•CCTV「測試」",CCTV1综合 https://mgtv.ottiptv.cc/mg/608807420.m3u8?userid=5003762030&sign=2f737a23da6aedc85c29fe80cdd4484d1ee782be60a8a708b869e24245595f9dbd61d6006df01179a20162598c2aa401242c15c474b28db4469c1e27808670ad515cd4ba01a68404b11d6fd9788bc62cfb&auth_token=44d5c3e602a57e0fbc9824ff814fb0a8
+#EXTINF:-1 tvg-id="CCTV1综合" tvg-name="CCTV1综合" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/2201/057/821/202204010054_1626677502161_H169_1080.jpg" group-title="•CCTV「測試」",CCTV1综合
+https://mgtv.ottiptv.cc/mg/608807420.m3u8?userid=5003762030&sign=2f737a23da6aedc85c29fe80cdd4484d1ee782be60a8a708b869e24245595f9dbd61d6006df01179a20162598c2aa401242c15c474b28db4469c1e27808670ad515cd4ba01a68404b11d6fd9788bc62cfb&auth_token=44d5c3e602a57e0fbc9824ff814fb0a8
 #EXTINF:-1 tvg-id="CCTV2财经" tvg-name="CCTV2财经" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/346/945/202205311432_1653977575541_H169_1080.jpg" group-title="•CCTV「測試」",CCTV2财经
 https://mgtv.ottiptv.cc/mg/631780532.m3u8?userid=5003762030&sign=020adc1b3915ee9f3011646450df2bfcbfebd5f5f3efee77e3f63c8cc42fbbff30d2e93719f8eadff1b6afb81d791b1f7fabaaf5ec28a790524b6d72d728857842eec4ce19f9cd653299fb10919215b30b&auth_token=44d5c3e602a57e0fbc9824ff814fb0a8
 
